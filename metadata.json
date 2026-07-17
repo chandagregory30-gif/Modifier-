@@ -1,0 +1,6 @@
+{
+  "name": "Modifier",
+  "description": "Zambian Secondary School Music Curriculum study and interactive listening companion",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
